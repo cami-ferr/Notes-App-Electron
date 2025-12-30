@@ -1,0 +1,148 @@
+
+.bloco{
+    display: flex;
+    flex-direction: column;
+    width: 100%; 
+    height: 100%; 
+    /* padding: 10px; */
+    background: var(--fundo-nota);
+    border-radius: 15px; 
+    border: var(--borda-nota);
+    /* margin-left: -4px; */
+}
+
+.amarelo{
+    --fundo-nota: #FFF8DE;
+    --borda-nota: 4px #F5C857 solid;
+    --cor-linha: 2px solid #F5C857;
+    --cor-botao: #F5C857;
+    --borda-menutemas: 2px solid #F5C857;
+}
+
+.rosa{
+    --fundo-nota: #FEEBF6;
+    --borda-nota: 4px rgba(247, 181, 202, 0.70) solid;
+    --cor-linha: 2px solid rgba(247, 181, 202, 0.70);
+    --cor-botao: #F7B5CA;
+    --borda-menutemas: 2px solid rgba(247, 181, 202, 0.70);
+}
+
+.azul{
+    --fundo-nota: #C5D3E8;
+    --borda-nota: 4px rgba(166, 174, 191, 0.70) solid;
+    --cor-linha: 2px solid rgba(166, 174, 191, 0.70);
+    --cor-botao: #A6AEBF;
+    --borda-menutemas: 2px solid rgba(166, 174, 191, 0.70);
+}
+
+/* LINHAS DIVISORIAS */
+.linha{
+    width: 90%;
+    border: none;
+    border-top: var(--cor-linha);
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+#texto{
+    height: 300px;
+    border: none;
+    background: transparent;
+    padding: 8px;
+    overflow-y: auto;
+    font-size: 15px;
+    font-family: 'Quicksand', sans-serif;
+}
+
+#texto:focus {
+    outline: none;
+}
+
+/* MENUS */
+.menu{
+    display: flex;
+    align-items: center;
+}
+
+.menu.topo{
+    -webkit-app-region: drag;
+}
+
+.menu.topo i{
+    font-size: 45px;
+    color: var(--cor-botao);
+    -webkit-app-region: no-drag;
+}
+
+.menu.topo button{
+    -webkit-app-region: no-drag;
+}
+
+.menu.baixo i{
+    font-size: 25px;
+    color: var(--cor-botao);
+}
+
+/* MENU DE BOTOES */
+.menutemas{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 120px; 
+    height: 35px; 
+    border-radius: 5px; 
+    background: var(--fundo-nota);
+    border: var(--borda-menutemas);
+
+     /* ESCONDER */
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease; 
+}
+
+.menutemas.aberto {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.btamarelo{
+    width: 20px;
+    height: 20px;
+    background: #FADA7A;
+    border: 2px rgba(250, 218, 122, 0.70) solid;
+}
+
+.btrosa{
+    width: 20px;
+    height: 20px;
+    background: #F7B5CA;
+    border: 2px rgba(247, 181, 202, 0.70) solid;
+}
+
+.btazul{
+    width: 20px;
+    height: 20px;
+    background: #A6AEBF;
+    border: 2px rgba(166, 174, 191, 0.70) solid
+}
+
+
+button{
+    outline: none;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+button.ativo {
+    background: rgba(0, 0, 0, 0.08);
+    border-radius: 6px;
+}
